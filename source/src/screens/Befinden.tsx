@@ -4,6 +4,7 @@ import { Icon } from "../components/Icon";
 import type { ModuleDef } from "../core/modules";
 import { useStored } from "../core/db";
 import { iso, todayISO } from "../core/overview";
+import { BefindenRueckschau } from "./BefindenRueckschau";
 
 type State = "gesund" | "angeschlagen" | "krank";
 interface HealthDay {
@@ -192,6 +193,7 @@ export function Befinden({ mod, back }: { mod: ModuleDef; back: () => void }) {
           </div>
         )}
       </div>
+      <BefindenRueckschau log={log} trunke={trunke} nahm={nahm} today={today} />
     </Shell>
   );
 }

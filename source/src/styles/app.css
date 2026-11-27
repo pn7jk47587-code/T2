@@ -789,3 +789,13 @@ input, textarea { font: inherit; color: inherit; }
 .bf-trunk { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 4px 10px; margin-bottom: 10px; }
 .bf-trunk small { color: var(--text-faint); font-size: 12.5px; }
 .bf-x { width: 28px; height: 28px; border-radius: 50%; color: var(--text-faint); font-size: 18px; line-height: 1; }
+
+.bf-bar { display: grid; grid-template-columns: minmax(0, 9.5em) 1fr auto; align-items: center; gap: 10px; margin: 6px 0; font-size: 14px; }
+.bf-bar span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bf-bar i { height: 8px; border-radius: 4px; background: rgba(255,255,255,.08); overflow: hidden; }
+.bf-bar b { display: block; height: 100%; border-radius: 4px; background: var(--accent, #9c2a3c); }
+.bf-bar em { min-width: 4.6em; text-align: right; font-style: normal; font-size: 12.5px; color: var(--text-faint); font-variant-numeric: tabular-nums; }
+.bf-kennzahlen { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 4px 0 6px; }
+.bf-kennzahlen b { display: block; font-size: 24px; line-height: 1.1; }
+.bf-kennzahlen small, .bf-fein, .bf-reg small { color: var(--text-faint); font-size: 12.5px; }
+.bf-reg { margin-bottom: 6px; }
