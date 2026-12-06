@@ -6,6 +6,8 @@ import "./fonts.css";
 import "./styles/theme.css";
 import "./styles/app.css";
 import "./styles/skins.css";
+import "./styles/buchmalerei.css";
+import "./styles/buchmalerei.gen.css";
 
 installShields();
 

@@ -1,6 +1,7 @@
 /** Überschriftenschrift: Unifraktur Cook (lokal eingebunden). */
-export function applyFont() {
+export function applyFont(skin = "") {
   const r = document.documentElement.style;
-  r.setProperty("--font-display", "'UnifrakturCook', Georgia, serif");
-  r.setProperty("--head-weight", "700");
+  const buch = skin.startsWith("buchmalerei");
+  r.setProperty("--font-display", buch ? "'Grenze Gotisch', Georgia, serif" : "'UnifrakturCook', Georgia, serif");
+  r.setProperty("--head-weight", buch ? "600" : "700");
 }

@@ -40,6 +40,8 @@ export const ICONS: Record<string, string[]> = {
 };
 
 export const UI_ICONS: Record<string, string[]> = {
+  /** Geschlossener Helm im Profil, wie im App-Symbol */
+  helmprofil: ["M6 16C4 11 5 5 11 4c3-.4 6 1 7 4l3 3-2 5-6 1 1 3H8l1-3-3-1Z", "M8 14c-1-4 0-7.5 4-8", "M13 10.5h7", "M10 12l3 5"],
   helm: ["M6 20.5v-7.2a6 6 0 0 1 12 0v7.2Z", "M7.5 13.2h9", "M12 7.3V3.5", "M9.5 16.5h1M13.5 16.5h1"],
   blitz: ["M13.5 2.5 6.5 13h5l-1 8.5 7-10.5h-5Z"],
   /** Mittelalterliche Manicula: Hand mit Manschette, Zeigefinger nach rechts */

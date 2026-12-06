@@ -19,6 +19,8 @@ export const skins: Skin[] = [
   { id: "burgund", name: "Burgund", particles: "embers" },
   { id: "schlicht", name: "Schlicht", particles: "none" },
   { id: "wappen", name: "Wappen", particles: "none", shield: "giebel" },
+  { id: "buchmalerei", name: "Buchmalerei", particles: "none" },
+  { id: "buchmalerei-nacht", name: "Buchmalerei Nacht", particles: "none" },
 ];
 
 export const getSkin = (id: string) => skins.find((s) => s.id === id) ?? skins[1];

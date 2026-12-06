@@ -102,6 +102,7 @@ export function Home({ go }: { go: (id: string) => void }) {
             )}
             <TileFrame style={tileStyle} />
             <Icon name={m.icon} />
+            <span className="tile-name">{m.title}</span>
           </button>
         ))}
       </nav>

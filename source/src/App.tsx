@@ -5,6 +5,7 @@ import { getModule } from "./core/modules";
 import { useStored } from "./core/db";
 import { Backdrop, Particles } from "./components/Scenery";
 import { Jetzt } from "./components/Jetzt";
+import { Leiste } from "./components/Leiste";
 import { applyFont } from "./core/fonts";
 import { getSkin, NavCtx, SkinCtx } from "./core/skins";
 
@@ -53,7 +54,7 @@ export default function App() {
   useEffect(() => {
     document.documentElement.setAttribute("data-skin", skin.id);
   }, [skin.id]);
-  useEffect(() => applyFont(), []);
+  useEffect(() => applyFont(skin.id), [skin.id]);
 
   const mod = id ? getModule(id) : undefined;
   const Screen = mod ? screenFor(mod.id) : null;
@@ -87,6 +88,7 @@ export default function App() {
           )}
           </Suspense>
         </div>
+        <Leiste id={id} go={go} />
           </>
         )}
       </NavCtx.Provider>

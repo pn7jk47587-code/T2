@@ -1,0 +1,81 @@
+/*
+ * Gewand „Buchmalerei“ (Entwurf B3): Leinen, Tusche, Moosgrün, Türkis, Ocker und Kupfer.
+ * Hell und Nacht. Feste Farben aus app.css werden in buchmalerei.gen.css angepasst.
+ */
+[data-skin="buchmalerei"] {
+  color-scheme: light;
+  --bg: #F4F1E6; --bg-2: #EAE8DA; --text: #22302B; --text-dim: #45534D; --text-faint: #5E6B64;
+  --surface: #FFFFFF; --surface-strong: #E8EBE0; --line: rgba(34,48,43,.16);
+  --ink: #22302B; --tab-bg: #FFFFFF; --tab-line: #22302B;
+  --tint-1: #2F6B5E; --tint-2: #D3A45A; --tint-3: #9A5233; --tint-4: #A9CBC2; --tint-5: #4F6B3A; --tint-6: #D9B49A; --tint-7: #2C5F6B; --tint-8: #C9D3B8;
+  --scene: linear-gradient(180deg, #F7F4EA, #EEEBDD);
+}
+[data-skin="buchmalerei-nacht"] {
+  color-scheme: dark;
+  --bg: #18201C; --bg-2: #1E2823; --text: #E9E4D4; --text-dim: #C2C8BE; --text-faint: #929E96;
+  --surface: #24302B; --surface-strong: #2C3A34; --line: rgba(233,228,212,.15);
+  --ink: #22302B; --tab-bg: #24302B; --tab-line: #5A6B62;
+  --tint-1: #2F6B5E; --tint-2: #C9984F; --tint-3: #9A5233; --tint-4: #8FB5AB; --tint-5: #4F6B3A; --tint-6: #C7A086; --tint-7: #2C5F6B; --tint-8: #AFBB9C;
+  --scene: linear-gradient(180deg, #1E2823, #141B18);
+}
+[data-skin^="buchmalerei"] {
+  --teal: var(--tint-1); --green: var(--tint-5); --sand: var(--tint-2); --clay: var(--tint-3); --moss: var(--tint-5); --umber: var(--tint-3); --moon: var(--text); --gold: #9A5233;
+  --burgund: #9A5233; --burgund-hell: #9A5233; --rune: #9A5233; --silber: var(--text-faint);
+  --name-shadow: none; --motto-style: italic; --icon-sw: 1.8; --icon-glow: 0px; --icon-filter: none;
+  --ring: linear-gradient(160deg, #D3A45A, #9A5233); --ring-shadow: 0 4px 14px rgba(34,48,43,.18);
+  --avatar-bg: linear-gradient(145deg, #2F6B5E, #22302B);
+  --tile-radius: 22px; --tile-inner-radius: 18px; --tile-bg: var(--surface); --tile-border: 1.5px solid var(--line); --tile-inner: none;
+  --tile-shadow: 0 3px 10px rgba(34,48,43,.12); --tile-ink: var(--ink);
+  --btn-bg: #2F6B5E; --btn-ink: #FFFFFF; --btn-shadow: 0 3px 10px rgba(34,48,43,.18);
+  --chip-bg: var(--surface); --radius: 20px;
+  --glitter: 211,164,90; --glitter2: 211,164,90;
+  --shield-a: #F4F1E6; --shield-b: #A9CBC2; --shield-c: #FFFFFF; --shield-stroke: #22302B;
+}
+[data-skin="buchmalerei-nacht"] { --gold: #E0915F; --burgund-hell: #E0915F; --rune: #E0915F; }
+
+/* Karten und Kopf */
+[data-skin^="buchmalerei"] .card { backdrop-filter: none; -webkit-backdrop-filter: none; box-shadow: 0 3px 10px rgba(34,48,43,.08); }
+[data-skin^="buchmalerei"] .topbar h1 { font-size: 30px; }
+[data-skin^="buchmalerei"] .back { width: 46px; height: 46px; border: 1.5px solid var(--line); background: var(--surface); }
+[data-skin^="buchmalerei"] .back svg { width: 24px; height: 24px; }
+[data-skin^="buchmalerei"] .emblem { display: none; }
+[data-skin^="buchmalerei"] .profile h1 { font-size: 34px; }
+
+/* Kacheln: farbige Felder mit großem Symbol und Namen */
+.tile-name { display: none; }
+[data-skin^="buchmalerei"] .grid, [data-skin^="buchmalerei"] .grid[data-tiles] { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; padding: 0; }
+[data-skin^="buchmalerei"] .grid[data-tiles] button.tile.tile {
+  aspect-ratio: auto; height: 104px; place-items: start; display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start;
+  padding: 12px 14px; box-sizing: border-box; border-radius: 22px; border: 1.5px solid rgba(34,48,43,.85); overflow: hidden;
+  box-shadow: 0 3px 10px rgba(34,48,43,.12); background: var(--tc); color: var(--tk); filter: none;
+}
+[data-skin^="buchmalerei"] .grid .tile::after, [data-skin^="buchmalerei"] .grid .tile svg.tile-frame { display: none; }
+[data-skin^="buchmalerei"] .grid[data-tiles] button.tile.tile svg:not(.tile-frame) {
+  width: 40px; height: 40px; margin: 0; filter: none; --icon-sw: 1.8;
+}
+[data-skin^="buchmalerei"] .tile-name { display: block; font-size: 17px; font-weight: 700; line-height: 1.1; text-align: left; }
+[data-skin^="buchmalerei"] .grid .tile:active { transform: scale(.97); filter: none; }
+[data-skin^="buchmalerei"] .grid[data-tiles] button.tile.tile:nth-child(8n+1) { --tc: var(--tint-1); --tk: #fff; }
+[data-skin^="buchmalerei"] .grid[data-tiles] button.tile.tile:nth-child(8n+2) { --tc: var(--tint-2); --tk: #22302B; }
+[data-skin^="buchmalerei"] .grid[data-tiles] button.tile.tile:nth-child(8n+3) { --tc: var(--tint-3); --tk: #fff; }
+[data-skin^="buchmalerei"] .grid[data-tiles] button.tile.tile:nth-child(8n+4) { --tc: var(--tint-4); --tk: #22302B; }
+[data-skin^="buchmalerei"] .grid[data-tiles] button.tile.tile:nth-child(8n+5) { --tc: var(--tint-5); --tk: #fff; }
+[data-skin^="buchmalerei"] .grid[data-tiles] button.tile.tile:nth-child(8n+6) { --tc: var(--tint-6); --tk: #22302B; }
+[data-skin^="buchmalerei"] .grid[data-tiles] button.tile.tile:nth-child(8n+7) { --tc: var(--tint-7); --tk: #fff; }
+[data-skin^="buchmalerei"] .grid[data-tiles] button.tile.tile:nth-child(8n+8) { --tc: var(--tint-8); --tk: #22302B; }
+
+/* Leiste unten (Stil wie Entwurf B2): schwebende Pille, runde Knöpfe, aktiver Knopf gefüllt */
+.leiste { display: none; }
+[data-skin^="buchmalerei"] .app { padding-bottom: calc(var(--safe-bottom) + 112px); }
+[data-skin^="buchmalerei"] .leiste {
+  display: flex; justify-content: space-around; align-items: center;
+  position: fixed; z-index: 40; left: 50%; transform: translateX(-50%); bottom: calc(var(--safe-bottom) + 14px);
+  width: min(492px, calc(100% - 28px)); height: 72px; box-sizing: border-box;
+  border-radius: 36px; background: var(--tab-bg); border: 1.5px solid var(--tab-line); box-shadow: 0 6px 20px rgba(34,48,43,.18);
+}
+[data-skin^="buchmalerei"] .leiste button {
+  width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; color: var(--text); border: 1.5px solid transparent;
+}
+[data-skin^="buchmalerei"] .leiste button svg { width: 30px; height: 30px; --icon-sw: 1.9; }
+[data-skin^="buchmalerei"] .leiste button.on { background: #9A5233; color: #fff; border-color: var(--tab-line); }
+[data-skin^="buchmalerei"] .leiste button:active { transform: scale(.94); }
