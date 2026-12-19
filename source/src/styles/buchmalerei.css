@@ -79,3 +79,11 @@
 [data-skin^="buchmalerei"] .leiste button svg { width: 30px; height: 30px; --icon-sw: 1.9; }
 [data-skin^="buchmalerei"] .leiste button.on { background: #9A5233; color: #fff; border-color: var(--tab-line); }
 [data-skin^="buchmalerei"] .leiste button:active { transform: scale(.94); }
+
+/* Knöpfe und Leisten am unteren Rand über die Schnellwahl heben */
+[data-skin^="buchmalerei"] .er-new { bottom: calc(var(--safe-bottom) + 100px); }
+[data-skin^="buchmalerei"] .gf-bar { bottom: calc(var(--safe-bottom) + 98px); }
+[data-skin^="buchmalerei"] .tw-toast { bottom: calc(var(--safe-bottom) + 108px); }
+[data-skin^="buchmalerei"] .fb-pult { bottom: calc(var(--safe-bottom) + 96px); }
+[data-skin^="buchmalerei"] .er-new { background: var(--surface); color: var(--text); border: 1.5px solid var(--tab-line); box-shadow: 0 6px 20px rgba(34,48,43,.18); }
+[data-skin^="buchmalerei"] .er-new span { background: #9A5233; }
